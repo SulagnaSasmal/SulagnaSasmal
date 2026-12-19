@@ -6,7 +6,7 @@
 
 **Expertise:** API References (Stripe/Plaid quality) · FinTech Domain Depth · Docs-as-Code Automation · Compliance Frameworks · System Architecture
 
-**Current Focus:** Open to senior-level opportunities in tech companies looking to scale documentation systems and establish documentation excellence.
+**Current focus:** API documentation, docs-as-code and AI tools for documentation teams.
 
 🌐 **Portfolio & profile:** [sulagnasasmal.com](https://sulagnasasmal.com)
 
