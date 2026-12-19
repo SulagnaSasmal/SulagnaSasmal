@@ -170,13 +170,9 @@ test('Metrics tracking system', () => {
 // Test 13: Portfolio documentation
 test('Portfolio documentation', () => {
   const portfolioPath = path.join(repoRoot, '.github', 'PORTFOLIO.md');
-  const recruiterPath = path.join(repoRoot, 'docs', 'RECRUITER_README.md');
 
   if (!fs.existsSync(portfolioPath)) {
     throw new Error('.github/PORTFOLIO.md not found');
-  }
-  if (!fs.existsSync(recruiterPath)) {
-    throw new Error('docs/RECRUITER_README.md not found');
   }
 });
 

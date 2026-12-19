@@ -1,7 +1,5 @@
 # GitHub Portfolio & Career Positioning
 
-**For Recruiters & Hiring Managers**
-
 ---
 
 ## About Me
@@ -19,12 +17,6 @@ I architect documentation systems that scale with complexity. My expertise spans
 
 ### Companies
 Fundtech, SunGard, Avaya, NICE Actimize
-
-### Open to
-- Senior Technical Writer roles at scaling tech companies
-- Documentation architecture positions
-- FinTech/compliance-focused companies
-- Contract/freelance documentation projects
 
 ---
 
