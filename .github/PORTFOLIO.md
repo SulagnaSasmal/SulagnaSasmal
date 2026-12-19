@@ -1,4 +1,4 @@
-# GitHub Portfolio & Career Positioning
+# GitHub Portfolio
 
 ---
 
