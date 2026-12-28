@@ -1911,7 +1911,7 @@ Developer-facing REST API reference for **PayPlus REST API v2.1** — authentica
 [![Live Site](https://img.shields.io/badge/Live%20Site-sulagnasasmal.github.io-7c3aed?style=flat-square&logo=githubpages&logoColor=white)](https://sulagnasasmal.github.io/fraudshield-docs/)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-fraudshield--docs-181717?style=flat-square&logo=github)](https://github.com/SulagnaSasmal/fraudshield-docs)
 
-9-section enterprise HTML documentation for **FraudShield AI Engine** — grounded in real NICE Actimize IFM/AMP architecture. Demonstrates expertise at the intersection of fraud domain knowledge, AI/ML model documentation, API reference writing, and regulatory compliance.
+9-section enterprise HTML documentation for **FraudShield AI Engine** — informed by my experience in fraud prevention documentation. Demonstrates expertise at the intersection of fraud domain knowledge, AI/ML model documentation, API reference writing, and regulatory compliance.
 
 | Audience | What they find here |
 |---|---|
