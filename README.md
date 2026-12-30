@@ -47,6 +47,14 @@ The products in the documentation samples are fictional.
 
 ---
 
+## Sponsor my work
+
+Sponsorship helps me maintain my open-source documentation tools and samples, and create practical resources for technical writers in regulated industries.
+
+**[Sponsor me on GitHub →](https://github.com/sponsors/SulagnaSasmal)**
+
+---
+
 ## Let's connect
 
 [LinkedIn](https://www.linkedin.com/in/sulagnasasmal) · [Blog](https://sulagnasasmal.github.io/blog/) · [Portfolio](https://sulagnasasmal.com)
