@@ -235,7 +235,7 @@ function updateReadmeWithSections(currentReadme, sections) {
   Object.entries(markers).forEach(([key, [start, end]]) => {
     const regex = new RegExp(`${start}[\\s\\S]*?${end}`, 'g');
     if (regex.test(updatedReadme)) {
-      updatedReadme = updatedReadme.replace(regex, sections[key]);
+      updatedReadme = updatedReadme.replace(regex, () => sections[key].trim());
     }
   });
 

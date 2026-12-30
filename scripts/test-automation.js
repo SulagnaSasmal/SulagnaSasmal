@@ -186,22 +186,15 @@ test('Repository templates', () => {
   }
 });
 
-// Test 15: README markers
-test('README auto-generation markers', () => {
-  const readmePath = path.join(repoRoot, 'README.md');
-  const content = fs.readFileSync(readmePath, 'utf-8');
+// Test 15: README stays short and sends visitors to the main site
+test('README is short and links to the main site', () => {
+  const content = fs.readFileSync(path.join(repoRoot, 'README.md'), 'utf-8');
 
-  const markers = [
-    'GITHUB_STATS_START',
-    'TOP_REPOS_START',
-    'LANGUAGES_START',
-    'ACTIVITY_START',
-  ];
-
-  for (const marker of markers) {
-    if (!content.includes(marker)) {
-      throw new Error(`Missing marker: ${marker}`);
-    }
+  if (!content.includes('https://sulagnasasmal.com/portfolio.html')) {
+    throw new Error('Missing link to the full project list');
+  }
+  if (content.split('\n').length > 150) {
+    throw new Error('README.md is over 150 lines');
   }
 });
 
