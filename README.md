@@ -10,6 +10,10 @@ For 20 years I’ve documented **payments, financial crime, asset management and
 
 🌐 **Portfolio & profile:** [sulagnasasmal.com](https://sulagnasasmal.com)
 
+✍️ **Technical blog:** [sulagnasasmal.com/blog](https://sulagnasasmal.com/blog/)
+
+🧳 **Travel stories:** [The Window Seat](https://sulagnasasmal.com/travel/)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sulagnasasmal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sulagnasasmal)
 [![Portfolio](https://img.shields.io/badge/Portfolio-sulagnasasmal.com-E8A84C?style=flat-square&logo=githubpages&logoColor=black)](https://sulagnasasmal.com)
 [![GitHub followers](https://img.shields.io/github/followers/SulagnaSasmal?style=flat-square&logo=github&label=Follow)](https://github.com/SulagnaSasmal)
@@ -57,4 +61,4 @@ Sponsorship helps me maintain my open-source documentation tools and samples, an
 
 ## Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/sulagnasasmal) · [Blog](https://sulagnasasmal.github.io/blog/) · [Portfolio](https://sulagnasasmal.com)
+[LinkedIn](https://www.linkedin.com/in/sulagnasasmal) · [Blog](https://sulagnasasmal.com/blog/) · [The Window Seat](https://sulagnasasmal.com/travel/) · [Portfolio](https://sulagnasasmal.com)
