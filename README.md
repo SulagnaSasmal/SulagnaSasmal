@@ -1,8 +1,8 @@
 # Hi, I'm Sulagna 👋
 
-**Senior Technical Writer · Documentation Architect · FinTech Specialist**
+**Documentation Engineer · Information Architect · AI Tools Builder**
 
-20 years architecting enterprise documentation systems for high-stakes domains: **payments, fraud prevention, financial compliance, and investment management**. I build documentation infrastructure that scales with complexity—turning complicated systems into clear, maintainable knowledge.
+For 20 years I’ve documented **payments, financial crime, asset management and communications software**. I write the docs, design how they fit together, and build the tools that keep them accurate.
 
 **Expertise:** API References (Stripe/Plaid quality) · FinTech Domain Depth · Docs-as-Code Automation · Compliance Frameworks · System Architecture
 
